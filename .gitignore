@@ -1,0 +1,11 @@
+# Local hatch-pet build workspace.
+run/
+
+# macOS
+.DS_Store
+
+# Editor and shell noise
+*.swp
+*.swo
+*~
+
