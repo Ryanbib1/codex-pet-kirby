@@ -1,27 +1,30 @@
 # kirby Codex Pet
 
-An original pink star-buddy pet for Codex.
+[![A postcard from Strawberry Cake Island: kirby waves, catches a berry, and hops. Click to play with kirby.](docs/previews/cake-island.gif)](https://kirby-codex-pet.wangziyanryan0816.chatgpt.site/)
 
-**[Play with kirby in your browser · 和 kirby 玩](https://kirby-codex-pet.wangziyanryan0816.chatgpt.site/)**
+**[去草莓蛋糕岛找 kirby 玩 · Play with kirby](https://kirby-codex-pet.wangziyanryan0816.chatgpt.site/)**
 
-Visit the strawberry cake island, feed kirby a berry, and take home a postcard. No installation needed.
+The little pink one with the star hair clip? That's kirby. Tap the postcard to visit, offer it a strawberry, and take a picture together. No sign-in or installation needed.
 
-`kirby` is a tiny pear-shaped bubble companion with blue oval eyes, blush cheeks, raspberry feet, a yellow star hair clip, and a plain unmarked belly. It was designed to feel cute, round, and game-like while remaining an original character rather than a copy of an existing mascot.
-
-![kirby contact sheet](docs/contact-sheet.png)
-
-## Preview
+## A Day With kirby
 
 | Idle | Waving | Jumping | Working | Review |
 | --- | --- | --- | --- | --- |
 | ![idle](docs/previews/idle.gif) | ![waving](docs/previews/waving.gif) | ![jumping](docs/previews/jumping.gif) | ![running](docs/previews/running.gif) | ![review](docs/previews/review.gif) |
+
+<details>
+<summary>Peek at all nine poses</summary>
+
+![kirby's animation contact sheet](docs/contact-sheet.png)
+
+</details>
 
 ## Install
 
 Clone the repo, then copy the packaged pet into your Codex pets folder:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/codex-pet-kirby.git
+git clone https://github.com/Ryanbib1/codex-pet-kirby.git
 cd codex-pet-kirby
 
 mkdir -p "$HOME/.codex/pets/kirby"
