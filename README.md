@@ -2,6 +2,10 @@
 
 An original pink star-buddy pet for Codex.
 
+**[Play with kirby in your browser · 和 kirby 玩](https://kirby-codex-pet.wangziyanryan0816.chatgpt.site/)**
+
+Visit the strawberry cake island, feed kirby a berry, and take home a postcard. No installation needed.
+
 `kirby` is a tiny pear-shaped bubble companion with blue oval eyes, blush cheeks, raspberry feet, a yellow star hair clip, and a plain unmarked belly. It was designed to feel cute, round, and game-like while remaining an original character rather than a copy of an existing mascot.
 
 ![kirby contact sheet](docs/contact-sheet.png)
